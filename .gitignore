@@ -1,0 +1,11 @@
+node_modules
+.nuxt
+.output
+.nitro
+.vinxi
+.env
+.env.*
+!.env.example
+.DS_Store
+dist
+video/
